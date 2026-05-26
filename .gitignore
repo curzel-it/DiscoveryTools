@@ -1,0 +1,30 @@
+# Claude Code: track shared config (settings.json, skills/, agents/, ...),
+# ignore personal/state files. Anthropic's recommended pattern.
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
+CLAUDE.local.md
+*.iml
+.kotlin
+.gradle
+**/build/
+xcuserdata
+!src/**/build/
+local.properties
+.idea
+.DS_Store
+captures
+.externalNativeBuild
+.cxx
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcodeproj/project.xcworkspace/
+!*.xcworkspace/contents.xcworkspacedata
+**/xcshareddata/WorkspaceSettings.xcsettings
+node_modules/
+composeApp/src/jvmTest/snapshots/frame_*_actual.png
+composeApp/src/jvmTest/snapshots/frame_*_diff.png
+composeApp/release/
+__release/
+__pycache__/
+temp/
